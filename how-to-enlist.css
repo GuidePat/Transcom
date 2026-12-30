@@ -1,0 +1,44 @@
+.home-link {
+    position: sticky;
+    top: 15px;
+    margin: 15px 0 0 15px;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    text-decoration: none;
+}
+.home-logo {
+    width: 100px;
+    height: 100px;
+}
+.home-title {
+    font-size: 1.4em;
+    font-weight: bold;
+}
+.enlist-cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 40px;
+}
+.enlist-cards li {
+    background: #1a1a1a;
+    border-top: 4px solid #d4e021;
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+    color: #b0b0b0;
+    line-height: 1.5;
+}
+.home-text {
+    display: flex;
+    flex-direction: column;
+}
+.motto {
+    font-size: 0.8em;
+    font-style: italic;
+}
